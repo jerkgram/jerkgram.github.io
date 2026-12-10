@@ -17,6 +17,17 @@
       "versions": [
         {
           "version": "13.5",
+          "buildVersion": "203",
+          "marketingVersion": "1.3.1",
+          "date": "2026-12-10T10:20:56Z",
+          "localizedDescription": "Jerkgram 1.3.1 Stable. Hotfix for launch black screen and data export. Based on Telegram for iOS 13.5.",
+          "downloadURL": "https://github.com/jerkgram/Jerkgram-iOS/releases/download/v1.3.1/Jerkgram-1.3.1-Build203.ipa",
+          "size": 110802672,
+          "sha256": "bd153636b3ded188f2f200a61a28db92b5f0a1a742c0f78c1265b09ddd4525f8",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "13.5",
           "buildVersion": "202",
           "marketingVersion": "1.3.0",
           "date": "2026-12-09T13:23:32Z",
