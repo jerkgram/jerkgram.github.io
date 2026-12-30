@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-labelledby="name">
+  <title id="name">Jerkgram</title>
+  <defs>
+    <linearGradient id="plum" x1=".42" y1="0" x2=".63" y2="1">
+      <stop stop-color="#684a70"/>
+      <stop offset=".24" stop-color="#5e4161"/>
+      <stop offset=".75" stop-color="#442b3d"/>
+      <stop offset="1" stop-color="#371f2b"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" fill="url(#plum)"/>
+  <path id="plane" fill="#d8efff" d="
+    M463 191
+    C381 225 248 284 169 319
+    C156 325 155 344 170 350
+    L221 370
+    C231 375 241 373 252 363
+    Q322 306 394 258
+    C398 255 400 262 394 267
+    L274 376
+    Q251 396 238 423
+    A12 12 0 1 0 248.5 429
+    C258 414 269 407 282 407
+    C306 407 323 430 321 454
+    A12 12 0 1 0 332 457
+    C337 436 352 419 373 419
+    C391 419 406 435 410 449
+    A12 12 0 1 0 420 445
+    C438 373 463 285 480 212
+    C484 196 477 186 463 191 Z"/>
+</svg>

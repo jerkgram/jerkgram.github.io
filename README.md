@@ -1,62 +1,32 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/jerkgram/Jerkgram-iOS/main/assets/readme/hero.svg" alt="Jerkgram — Telegram, with more control." width="100%">
-</p>
+# Jerkgram · [jerkgram.app](https://jerkgram.app/)
 
-<p align="center">
-  <strong>Official website repository for Jerkgram.</strong><br>
-  <sub>Telegram, with more control.</sub>
-</p>
+**[English](https://jerkgram.app/) · [Русский](https://jerkgram.app/ru/)**
 
-<p align="center">
-  <a href="https://jerkgram.app/"><strong>Open website</strong></a> ·
-  <a href="https://github.com/jerkgram/Jerkgram-iOS"><strong>iOS source</strong></a> ·
-  <a href="https://github.com/jerkgram/Jerkgram-iOS/releases"><strong>Releases</strong></a> ·
-  <a href="https://t.me/JerkgramApp"><strong>Stable channel</strong></a> ·
-  <a href="https://t.me/JerkgramCommunity"><strong>Community</strong></a>
-</p>
+This repository serves the Jerkgram website via GitHub Pages. The iOS app and its source are in [Jerkgram-iOS](https://github.com/jerkgram/Jerkgram-iOS).
 
-# Jerkgram website
+Главная страница и страница поддержки доступны на двух языках. Для просмотра этих страниц не нужен JavaScript. Исходники клиента и IPA публикуются в [репозитории iOS](https://github.com/jerkgram/Jerkgram-iOS/releases).
 
-This repository publishes the official Jerkgram website at **[jerkgram.app](https://jerkgram.app/)** through GitHub Pages.
+| Page | English | Русский |
+|---|---|---|
+| Jerkgram | [Download](https://jerkgram.app/#download) | [Скачать](https://jerkgram.app/ru/#download) |
+| Project | [Support](https://jerkgram.app/support/) | [Поддержать](https://jerkgram.app/ru/support/) |
 
-The website is the product-facing home of Jerkgram: it presents the client, real interface material, release entry points, community links and source transparency without duplicating the full application source tree.
+## Releases · Релизы
 
-## Repository role
+The [release pointer](latest.json), [mirror list](mirrors.json) and [shared source for AltStore Classic and SideStore](altstore-source.json) point to the same GitHub IPA. The first entry in the feed uses the app’s bundle version and build number. The Jerkgram version is in `marketingVersion`. The two localized pages link to the release on GitHub until the metadata matches.
 
-```text
-index.html            Production website
-latest.json           Public pointer to the canonical Stable release
-altstore-source.json  Official AltStore Classic / SideStore source metadata
-mirrors.json          Canonical and mirror distribution metadata
-.nojekyll             GitHub Pages static-site configuration
+Для нового релиза обновляйте обе страницы и три JSON-файла вместе. Версия Jerkgram указана в `marketingVersion`. Поля `version` и `buildVersion` соответствуют `Info.plist` в IPA. При расхождении данных остаётся ссылка на страницу релиза в GitHub.
+
+The editable mark is [icon.svg](icon.svg). Regenerate `favicon.png` (32 px), `apple-touch-icon.png` (180 px) and `assets/icon-640.png` (640 px for the app feed) when changing it.
+
+Чтобы заменить значок сайта, отредактируйте градиент `plum` и силуэт `plane` в [icon.svg](icon.svg). Обновите также три PNG для браузеров, домашнего экрана iOS и каталога приложений.
+
+```sh
+rsvg-convert -w 32 -h 32 icon.svg -o favicon.png
+rsvg-convert -w 180 -h 180 icon.svg -o apple-touch-icon.png
+rsvg-convert -w 640 -h 640 icon.svg -o assets/icon-640.png
 ```
 
-Application source, release provenance, build documentation and issue tracking belong in **[`jerkgram/Jerkgram-iOS`](https://github.com/jerkgram/Jerkgram-iOS)**.
+## Telegram
 
-## Release integration
-
-Stable versions are published through **[GitHub Releases](https://github.com/jerkgram/Jerkgram-iOS/releases)** and **[@JerkgramApp](https://t.me/JerkgramApp)**.
-
-For a Stable release, the website is intended to expose two distinct actions:
-
-- **Download IPA** — direct download of the IPA asset attached to the matching GitHub Release;
-- **View on GitHub** — the canonical GitHub Release page containing release notes, provenance and source links.
-
-AltStore Classic and SideStore use the same official source metadata at [`altstore-source.json`](altstore-source.json). Both installation/update channels point to the same canonical GitHub Release IPA; SideStore does not use a separate Jerkgram feed.
-
-[`mirrors.json`](mirrors.json) records the canonical distribution endpoint and can later distinguish verified mirrors from third-party distribution without changing GitHub Releases as the release authority.
-
-The website repository does not act as a separate IPA archive.
-
-## Project
-
-Jerkgram is an independent alternative Telegram client for iOS focused on recovery, message context, customization and additional control.
-
-Jerkgram is not an official Telegram application and is not affiliated with, endorsed by, or produced by Telegram.
-
----
-
-<p align="center">
-  <strong>Jerkgram</strong><br>
-  <sub>Familiar. Not ordinary.</sub>
-</p>
+[Project news · Новости](https://t.me/JerkgramApp) · [iOS](https://t.me/JerkgramiOS) · [Android](https://t.me/JerkgramAndroid) · [Community & beta · Сообщество и бета-тест](https://t.me/JerkgramCommunity)

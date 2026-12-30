@@ -2,7 +2,7 @@
   "name": "Jerkgram",
   "identifier": "io.github.jerkgram.source",
   "subtitle": "Official Jerkgram source",
-  "description": "Official source for Stable Jerkgram releases.",
+  "description": "Official source for stable Jerkgram releases for iOS.\n\nОфициальный источник стабильных версий Jerkgram для iOS.",
   "website": "https://jerkgram.app/",
   "sourceURL": "https://jerkgram.app/altstore-source.json",
   "apps": [
@@ -11,10 +11,21 @@
       "bundleIdentifier": "com.jerkgram.ios",
       "developerName": "Jerkgram",
       "subtitle": "Telegram, with more control.",
-      "localizedDescription": "Jerkgram is an independent alternative Telegram client for iOS focused on recovery, message context, customization and additional control.",
-      "iconURL": "https://raw.githubusercontent.com/jerkgram/Jerkgram-iOS/v1.0.2/Telegram/Telegram-iOS/JerkgramGlassUIPreviews/JerkgramGlassRevealPreview.png",
+      "localizedDescription": "An independent Telegram client for iOS with optional local message history, a music player with synced lyrics and per-account chat settings. Jerkgram has no push notifications. You can keep Telegram installed for alerts.\n\nНезависимый клиент Telegram для iOS. Плеер с текстами песен, локальная история по выбору и отдельные настройки чатов для каждого аккаунта. В Jerkgram нет push-уведомлений. Для них можно оставить официальный Telegram.",
+      "iconURL": "https://jerkgram.app/assets/icon-640.png",
       "category": "social",
       "versions": [
+        {
+          "version": "13.5",
+          "buildVersion": "243",
+          "marketingVersion": "2.0.0",
+          "date": "2026-12-30T12:05:26Z",
+          "localizedDescription": "Jerkgram 2.0.0 · Build 243. Music player, chat export, optional local history and new chat controls.\n\nJerkgram 2.0.0 · Сборка 243. Плеер, экспорт чата, локальная история по выбору и новые настройки чатов.",
+          "downloadURL": "https://github.com/jerkgram/Jerkgram-iOS/releases/download/v2.0.0/Jerkgram-2.0.0.ipa",
+          "size": 108805257,
+          "sha256": "02a5d27b2121d04226eb917a587f895a1f1f73facf3bc56686f659bd4b6017bf",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "13.5",
           "buildVersion": "203",
@@ -94,5 +105,6 @@
       }
     }
   ],
-  "news": []
+  "news": [],
+  "iconURL": "https://jerkgram.app/assets/icon-640.png"
 }

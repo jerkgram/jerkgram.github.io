@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070b12">
+<title>Jerkgram 2.0.0 для iOS — независимый клиент Telegram</title>
+<meta name="description" content="Скачайте Jerkgram для iPhone и iPad. Музыкальный плеер, локальная история и настройки чатов. Нужны iOS 15 или новее и подпись IPA. Push-уведомлений нет.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jerkgram 2.0.0 для iOS — независимый клиент Telegram">
+<meta name="twitter:description" content="Скачайте Jerkgram для iPhone и iPad. Музыкальный плеер, локальная история и настройки чатов. Нужны iOS 15 или новее и подпись IPA. Push-уведомлений нет.">
+<meta name="twitter:image" content="https://jerkgram.app/assets/preview-ru.png">
+<meta name="twitter:image:alt" content="Jerkgram 2.0.0 для iOS. Сборка 243 на базе Telegram 13.5.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jerkgram">
+<meta property="og:title" content="Jerkgram 2.0.0 для iOS — независимый клиент Telegram">
+<meta property="og:description" content="Скачайте Jerkgram для iPhone и iPad. Музыкальный плеер, локальная история и настройки чатов. Нужны iOS 15 или новее и подпись IPA. Push-уведомлений нет.">
+<meta property="og:url" content="https://jerkgram.app/ru/">
+<meta property="og:image" content="https://jerkgram.app/assets/preview-ru.png">
+<meta property="og:image:alt" content="Jerkgram 2.0.0 для iOS. Сборка 243 на базе Telegram 13.5.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<link rel="canonical" href="https://jerkgram.app/ru/">
+<link rel="alternate" hreflang="en" href="https://jerkgram.app/">
+<link rel="alternate" hreflang="ru" href="https://jerkgram.app/ru/">
+<link rel="alternate" hreflang="x-default" href="https://jerkgram.app/">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="/icon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Jerkgram", "url": "https://jerkgram.app/ru/", "operatingSystem": "iOS 15.0+", "applicationCategory": "CommunicationApplication", "softwareVersion": "2.0.0", "description": "Скачайте Jerkgram для iPhone и iPad. Музыкальный плеер, локальная история и настройки чатов. Нужны iOS 15 или новее и подпись IPA. Push-уведомлений нет.", "inLanguage": "ru", "image": "https://jerkgram.app/assets/preview-ru.png", "installUrl": "https://github.com/jerkgram/Jerkgram-iOS/releases/tag/v2.0.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": ["https://github.com/jerkgram/Jerkgram-iOS", "https://t.me/JerkgramiOS", "https://t.me/JerkgramApp"]}</script><script>// Runs before the page is painted. Each language also has its own complete HTML.
+(() => {
+    const page = document.documentElement.lang;
+    const url = new URL(location.href);
+    const requested = url.searchParams.get("lang");
+    const valid = value => value === "ru" || value === "en";
+    let saved;
+    try { saved = localStorage.getItem("jg_lang"); } catch {}
+    const preferred = valid(saved) ? saved : (/^ru(?:-|$)/i.test(navigator.language) ? "ru" : "en");
+    const lang = valid(requested) ? requested : (page === "ru" ? "ru" : preferred);
+    if (location.protocol !== "http:" && location.protocol !== "https:") return;
+    if (valid(requested)) {
+        try {
+            localStorage.setItem("jg_lang", lang);
+            url.searchParams.delete("lang");
+        } catch { /* Keep the explicit selection in the URL if storage is blocked. */ }
+    }
+    if (lang !== page) {
+        const path = location.pathname.endsWith("/support/") || location.pathname.endsWith("/support/index.html")
+            ? "/support/" : "/";
+        url.pathname = (lang === "ru" ? "/ru" : "") + path;
+        location.replace(url.href);
+    } else if (location.href !== url.href) {
+        history.replaceState(history.state, "", url.href);
+    }
+})();
+</script><link rel="stylesheet" href="/assets/home.css">
+<link rel="stylesheet" href="/assets/updates.css">
+<script src="/assets/navigation.js" defer></script><script src="/assets/release.js" defer></script><script src="/assets/stories.js" defer></script>
+</head>
+<body>
+<header class="nav-wrap">
+  <div class="shell site-nav">
+    <a class="brand" href="#top">Jerkgram</a>
+    <nav class="nav-links" aria-label="Основное меню">
+      <a href="#features">Функции</a>
+      <a href="#download">Скачать</a>
+      <a href="#community">Сообщество</a>
+      <a data-nav-source target="_blank" rel="noopener" href="https://github.com/jerkgram/Jerkgram-iOS/tree/v2.0.0"><span>Исходники</span> ↗</a>
+      <a href="/ru/support/">Поддержать</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="lang" aria-label="Выбор языка">
+<a href="/ru/?lang=ru" data-lang="ru" hreflang="ru" lang="ru" aria-label="Русский" class="active" aria-current="page">RU</a><span>/</span><a href="/?lang=en" data-lang="en" hreflang="en" lang="en" aria-label="English">EN</a>
+</div>
+      <a href="#download" class="nav-fallback">Скачать</a><button class="nav-menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" data-close="Закрыть"><span data-menu-label>Меню</span><i aria-hidden="true"></i></button>
+    </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" data-mobile-menu aria-label="Мобильное меню" hidden>
+    <div class="shell mobile-menu-inner">
+      <a href="#features">Функции</a>
+      <a href="#download">Скачать</a>
+      <a href="#community">Сообщество</a>
+      <a data-nav-source target="_blank" rel="noopener" href="https://github.com/jerkgram/Jerkgram-iOS/tree/v2.0.0"><span>Исходники</span> ↗</a>
+      <a href="/ru/support/">Поддержать</a>
+    </div>
+  </nav>
+</header>
+<main>
+<section class="hero" id="top"><div class="shell hero-grid">
+<div class="hero-copy visible" data-reveal data-motion="left">
+<p class="eyebrow muted">Независимый клиент Telegram для iOS</p>
+<h1 class="hero-profile">
+<span>Jerk</span><span>gram</span>
+</h1>
+<p class="hero-tag">Больше контроля в Telegram.</p>
+<p>Слушайте музыку с текстом, выбирайте, что видеть в списке чатов, и сохраняйте историю сообщений на устройстве.</p>
+<div class="hero-actions">
+<a class="cta primary" href="#download" data-hero-download aria-describedby="hero-install-note">Скачать 2.0.0 ↓</a><a class="cta secondary" href="#recovery">Функции ↓</a>
+</div>
+<div class="install-note" id="hero-install-note">Перед установкой подпишите IPA. В Jerkgram нет push-уведомлений. Для них можно оставить официальный Telegram на том же устройстве.</div>
+</div>
+<figure class="hero-device visible" data-reveal data-motion="phone"><div class="phone">
+<span class="island"></span><img class="phone-screen" src="/assets/screens/profile.webp" alt="Профиль в предыдущей версии Jerkgram на iPhone" width="1000" height="2168" decoding="async" fetchpriority="high">
+</div>
+<figcaption>Профиль в предыдущей версии. В 2.0 дополнительные вкладки отключены.</figcaption></figure>
+</div></section>
+<section class="recovery" id="recovery" data-story-carousel data-story-tone="dark">
+  <div class="shell recovery-grid">
+    <div class="recovery-copy visible" data-reveal data-motion="left">
+      <p class="eyebrow muted">01 / Локальная история</p>
+      <h2>Что останется в чате, решаете вы.</h2>
+      <p>Сохранение и показ удалённых сообщений по умолчанию выключены. Когда Jerkgram узнаёт об удалении, он может оставить копию, если сохранение включено, облачное сообщение уже есть на устройстве и его разрешено копировать.</p>
+    </div>
+    <div class="story-visual-stack visible" data-reveal data-motion="phone">
+      <div class="recovery-device phone story-device" data-story-device>
+        <span class="island"></span>
+        <div class="recovery-screen story-screens">
+<img class="story-frame active" data-story-frame src="/assets/screens/conversation.webp" alt="Переписка до удаления сообщения" width="1000" height="2168" decoding="async" loading="lazy" data-label="ДО" aria-hidden="false">
+<img class="story-frame" data-story-frame src="/assets/screens/local-copy.webp" alt="Локальная копия сообщения после удаления" width="1000" height="2168" decoding="async" loading="lazy" data-label="КОПИЯ" aria-hidden="true">
+</div>
+        <div class="story-stage-label">
+<span>ИСТОРИЯ</span><b data-story-status>ДО</b>
+</div>
+      </div>
+      <div class="story-controls" aria-label="История" role="group" hidden="">
+      <button class="story-arrow" type="button" data-story-prev aria-label="Предыдущий кадр">‹</button>
+      <div class="story-progress" data-story-progress>
+<button class="story-segment active" type="button" data-story-dot="0" aria-label="Кадр 1 · Переписка до удаления сообщения"></button><button class="story-segment" type="button" data-story-dot="1" aria-label="Кадр 2 · Локальная копия сообщения после удаления"></button>
+</div>
+      <button class="story-arrow" type="button" data-story-next aria-label="Следующий кадр">›</button>
+    <button type="button" class="story-arrow" data-pause="Приостановить показ" data-play="Продолжить показ"></button>
+</div>
+    </div>
+  </div>
+</section>
+<section class="features" id="features"><div class="shell">
+<div class="features-intro visible" data-reveal data-motion="up">
+<p class="eyebrow">Внутри чата</p>
+<div>
+<h2>Что изменилось в переписке</h2>
+<p>Для каждого аккаунта можно отдельно настроить правки, цитаты и вложения. В локальную историю не попадают секретные чаты, сообщения с таймером, платные медиа и сообщения с запретом копирования.</p>
+</div>
+</div>
+<article class="feature-row"><div class="feature-copy visible" data-reveal data-motion="left">
+<p class="eyebrow">02 / История правок</p>
+<h3>Сравните версии</h3>
+<p>Включите сохранение правок, чтобы хранить на устройстве исходный текст и до 30 версий. Их показ в чате включается отдельно.</p>
+</div>
+<div class="feature-visual visible" data-reveal data-motion="scale"><div class="feature-phone phone">
+<span class="island"></span><img class="phone-screen" src="/assets/screens/edits.webp" alt="Две версии отредактированного сообщения" width="1000" height="2168" decoding="async" loading="lazy">
+</div></div></article>
+<article class="feature-row reverse"><div class="feature-copy visible" data-reveal data-motion="left">
+<p class="eyebrow">03 / Цитаты</p>
+<h3>Ответьте цитатой</h3>
+<p>Если включить цитирование, при ответе на удалённое сообщение в новый текст попадёт цитата из локальной копии. Собеседник увидит её, даже если исходное сообщение уже недоступно.</p>
+</div>
+<div class="feature-visual visible" data-reveal data-motion="scale"><div class="feature-phone phone">
+<span class="island"></span><img class="phone-screen" src="/assets/screens/quote.webp" alt="Ответ с цитатой из локальной копии" width="1000" height="2168" decoding="async" loading="lazy">
+</div></div></article>
+<section class="feature-row" id="media-story" data-story-carousel data-story-tone="light">
+  <div class="feature-copy visible" data-reveal data-motion="left">
+    <p class="eyebrow">04 / Вложения</p>
+    <h3>Сохраните вложения</h3>
+    <p>Отдельно включите сохранение вложений. Для копии нужен полностью загруженный файл. В настройках хранилища можно проверить размер копий и удалить ненужные.</p>
+  </div>
+  <div class="feature-visual visible" data-reveal data-motion="scale">
+    <div class="story-visual-stack story-media-stack">
+      <div class="feature-phone phone story-device" data-story-device>
+        <span class="island"></span>
+        <div class="story-screens">
+<img class="story-frame active" data-story-frame src="/assets/screens/photo.webp" alt="Загруженное фото в чате" width="1000" height="2168" decoding="async" loading="lazy" data-label="ФОТО" aria-hidden="false">
+<img class="story-frame" data-story-frame src="/assets/screens/context.webp" alt="Контекст ответа на фото" width="1000" height="2168" decoding="async" loading="lazy" data-label="ОТВЕТ" aria-hidden="true">
+</div>
+        <div class="story-stage-label">
+<span>МЕДИА</span><b data-story-status>ФОТО</b>
+</div>
+      </div>
+      <div class="story-controls" aria-label="Медиа" role="group" hidden="">
+      <button class="story-arrow" type="button" data-story-prev aria-label="Предыдущий кадр">‹</button>
+      <div class="story-progress" data-story-progress>
+<button class="story-segment active" type="button" data-story-dot="0" aria-label="Кадр 1 · Загруженное фото в чате"></button><button class="story-segment" type="button" data-story-dot="1" aria-label="Кадр 2 · Контекст ответа на фото"></button>
+</div>
+      <button class="story-arrow" type="button" data-story-next aria-label="Следующий кадр">›</button>
+    <button type="button" class="story-arrow" data-pause="Приостановить показ" data-play="Продолжить показ"></button>
+</div>
+    </div>
+  </div>
+</section>
+</div></section>
+<section class="interface" id="interface"><div class="shell interface-grid">
+<div class="interface-copy visible" data-reveal data-motion="left">
+<p class="eyebrow">Настройки</p>
+<h2>Настройте под себя</h2>
+<p>Скройте истории или кнопку записи, расширьте посты в каналах и отключите автоматический Markdown, сохранив ручное форматирование. На иллюстрации показана предыдущая версия настроек.</p>
+</div>
+<div class="settings-clean-crop visible" data-reveal data-motion="scale"><img src="/assets/screens/settings.webp" alt="Настройки Jerkgram в предыдущей версии" width="1000" height="1143" decoding="async" loading="lazy"></div>
+</div></section>
+
+<section class="gifts" id="gifts" data-story-carousel data-story-tone="dark">
+  <div class="shell">
+    <div class="gift-heading visible" data-reveal data-motion="left">
+      <p class="eyebrow muted">05 / Подарки</p>
+      <h2>Что можно подарить</h2>
+      <p class="gift-lead">В каталоге видны подарки, доступные получателю по данным Telegram. Перед отправкой можно проверить цену в звёздах.</p>
+      <p class="gift-qualifier">Если подарок распродан или исчерпан лимит, могут быть доступны предложения на перепродаже. Открытая карточка сама по себе не означает, что подарок можно отправить.</p>
+    </div>
+    <div class="story-showcase visible" data-reveal data-motion="phone">
+      <div class="gift-device-wrap">
+        <div class="gift-device phone story-device" data-story-device>
+          <span class="island"></span>
+          <div class="gift-screens story-screens">
+<img class="gift-frame story-frame active" data-story-frame src="/assets/screens/catalog.webp" alt="Каталог подарков Telegram и цены в звёздах" width="709" height="1536" decoding="async" loading="lazy" data-label="КАТАЛОГ" aria-hidden="false">
+<img class="gift-frame story-frame" data-story-frame src="/assets/screens/gift-price.webp" alt="Проверка цены перед отправкой подарка" width="709" height="1536" decoding="async" loading="lazy" data-label="ЦЕНА" aria-hidden="true">
+</div>
+          <div class="story-stage-label">
+<span>ПОДАРКИ</span><b data-story-status>КАТАЛОГ</b>
+</div>
+        </div>
+        <div class="story-controls" aria-label="Подарки" role="group" hidden="">
+      <button class="story-arrow" type="button" data-story-prev aria-label="Предыдущий кадр">‹</button>
+      <div class="story-progress" data-story-progress>
+<button class="story-segment active" type="button" data-story-dot="0" aria-label="Кадр 1 · Каталог подарков Telegram и цены в звёздах"></button><button class="story-segment" type="button" data-story-dot="1" aria-label="Кадр 2 · Проверка цены перед отправкой подарка"></button>
+</div>
+      <button class="story-arrow" type="button" data-story-next aria-label="Следующий кадр">›</button>
+    <button type="button" class="story-arrow" data-pause="Приостановить показ" data-play="Продолжить показ"></button>
+</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="once" id="view-once" data-story-carousel data-story-tone="dark">
+  <div class="shell">
+    <div class="once-heading visible" data-reveal data-motion="left">
+      <div>
+        <p class="eyebrow muted">06 / Одноразовые медиа</p>
+        <h2>Сохранение при просмотре</h2>
+      </div>
+      <p class="once-lead">По умолчанию при просмотре доступна кнопка сохранения фото и видео. Для записи вручную нужен доступ к «Фото». Функция недоступна в секретных чатах, для платных медиа и после истечения срока просмотра. Спросите согласие отправителя.</p>
+    </div>
+    <div class="story-showcase visible" data-reveal data-motion="phone">
+      <div class="once-device-wrap">
+        <div class="once-device phone story-device" data-story-device>
+          <span class="island"></span>
+          <div class="once-screens story-screens">
+<img class="once-frame story-frame active" data-story-frame src="/assets/screens/view-once.webp" alt="Кнопка сохранения в окне просмотра" width="709" height="1536" decoding="async" loading="lazy" data-label="ПРОСМОТР" aria-hidden="false">
+<img class="once-frame story-frame" data-story-frame src="/assets/screens/photos.webp" alt="Фотография в медиатеке iOS" width="709" height="1536" decoding="async" loading="lazy" data-label="МЕДИАТЕКА" aria-hidden="true">
+</div>
+          <div class="story-stage-label">
+<span>ПРОСМОТР</span><b data-story-status>ПРОСМОТР</b>
+</div>
+        </div>
+        <div class="story-controls" aria-label="Просмотр" role="group" hidden="">
+      <button class="story-arrow" type="button" data-story-prev aria-label="Предыдущий кадр">‹</button>
+      <div class="story-progress" data-story-progress>
+<button class="story-segment active" type="button" data-story-dot="0" aria-label="Кадр 1 · Кнопка сохранения в окне просмотра"></button><button class="story-segment" type="button" data-story-dot="1" aria-label="Кадр 2 · Фотография в медиатеке iOS"></button>
+</div>
+      <button class="story-arrow" type="button" data-story-next aria-label="Следующий кадр">›</button>
+    <button type="button" class="story-arrow" data-pause="Приостановить показ" data-play="Продолжить показ"></button>
+</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="bot-story" id="bot-account" data-story-carousel data-story-tone="dark">
+  <div class="shell">
+    <div class="bot-heading visible" data-reveal data-motion="left">
+      <div>
+        <p class="eyebrow muted">07 / Аккаунты ботов</p>
+        <h2>Вход от имени бота</h2>
+      </div>
+      <div class="bot-copy">
+        <p>На экране входа выберите «Войти как бот» и введите токен своего бота из BotFather. Когда Telegram подтвердит вход, бот появится в списке как отдельный аккаунт.</p>
+        <small>Telegram ограничивает доступ ботов к чатам и обновлениям. История старых диалогов может быть неполной. Никому не передавайте токен.</small>
+      </div>
+    </div>
+    <div class="story-showcase bot-showcase visible" data-reveal data-motion="phone">
+      <div class="bot-device-wrap">
+        <div class="bot-device phone story-device" data-story-device>
+          <span class="island"></span>
+          <div class="bot-screens story-screens">
+<img class="bot-frame story-frame active" data-story-frame data-bot-frame="0" src="/assets/screens/accounts.webp" alt="Бот в списке аккаунтов" width="709" height="1536" decoding="async" loading="lazy" data-label="АККАУНТЫ" aria-hidden="false">
+<img class="bot-frame story-frame" data-story-frame data-bot-frame="1" src="/assets/screens/bot.webp" alt="Выбранный аккаунт бота" width="709" height="1536" decoding="async" loading="lazy" data-label="БОТ" aria-hidden="true">
+<img class="bot-frame story-frame" data-story-frame data-bot-frame="2" src="/assets/screens/bot-chat.webp" alt="Переписка от имени бота" width="709" height="1536" decoding="async" loading="lazy" data-label="ЧАТ" aria-hidden="true">
+<img class="bot-frame story-frame" data-story-frame data-bot-frame="3" src="/assets/screens/bot-profile.webp" alt="Профиль бота" width="709" height="1536" decoding="async" loading="lazy" data-label="ПРОФИЛЬ" aria-hidden="true">
+</div>
+          <div class="story-stage-label">
+<span>БОТЫ</span><b data-story-status>АККАУНТЫ</b>
+</div>
+        </div>
+        <div class="story-controls" aria-label="Боты" role="group" hidden="">
+      <button class="story-arrow" type="button" data-story-prev aria-label="Предыдущий кадр">‹</button>
+      <div class="story-progress" data-story-progress>
+<button class="story-segment active" type="button" data-story-dot="0" aria-label="Кадр 1 · Бот в списке аккаунтов"></button><button class="story-segment" type="button" data-story-dot="1" aria-label="Кадр 2 · Выбранный аккаунт бота"></button><button class="story-segment" type="button" data-story-dot="2" aria-label="Кадр 3 · Переписка от имени бота"></button><button class="story-segment" type="button" data-story-dot="3" aria-label="Кадр 4 · Профиль бота"></button>
+</div>
+      <button class="story-arrow" type="button" data-story-next aria-label="Следующий кадр">›</button>
+    <button type="button" class="story-arrow" data-pause="Приостановить показ" data-play="Продолжить показ"></button>
+</div>
+        <div class="bot-microcopy" aria-hidden="true">
+          <span>Бот — отдельный аккаунт.</span>
+          <span>Отвечайте от его имени.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="community" id="community">
+  <div class="shell community-editorial">
+    <div class="community-heading visible" data-reveal data-motion="up">
+      <p class="eyebrow muted">Проект</p>
+      <h2>Будем на связи</h2>
+      <p>Читайте новости проекта или подпишитесь только на релизы для своего устройства.</p>
+    </div>
+    <div class="community-list">
+      <a href="https://t.me/JerkgramApp" target="_blank" rel="noopener" class="community-row visible" data-reveal="" data-motion="up"><span class="community-number">01</span><div>
+<h3>Новости проекта</h3>
+<p>Общие анонсы Jerkgram для всех платформ.</p>
+</div>
+<span class="community-action">@JerkgramApp ↗</span></a><a href="https://t.me/JerkgramiOS" target="_blank" rel="noopener" class="community-row visible" data-reveal="" data-motion="up"><span class="community-number">02</span><div>
+<h3>Jerkgram для iOS</h3>
+<p>Релизы для iPhone и iPad и списки изменений.</p>
+</div>
+<span class="community-action">@JerkgramiOS ↗</span></a><a href="https://t.me/JerkgramAndroid" target="_blank" rel="noopener" class="community-row visible" data-reveal="" data-motion="up"><span class="community-number">03</span><div>
+<h3>Jerkgram для Android</h3>
+<p>Сборки и обновления Android в официальном канале.</p>
+</div>
+<span class="community-action">@JerkgramAndroid ↗</span></a><a href="https://t.me/JerkgramCommunity" target="_blank" rel="noopener" class="community-row visible" data-reveal="" data-motion="up"><span class="community-number">04</span><div>
+<h3>Jerkgram Community</h3>
+<p>Бета-тестирование, помощь с установкой, отзывы и сообщения об ошибках.</p>
+</div>
+<span class="community-action">@JerkgramCommunity ↗</span></a>
+</div>
+  </div>
+</section>
+<section class="download download-editorial" id="download">
+  <div class="shell release-editorial-grid">
+    <div class="release-intro visible" data-reveal data-motion="up">
+      <p class="eyebrow muted">Скачать</p>
+      <h2>Скачать Jerkgram</h2>
+      <p>Новое в 2.0.0 · Плеер, настройки чатов и экспорт переписки. Включите плеер в настройках Jerkgram, а автопоиск текстов — в меню плеера.</p>
+    </div>
+    <div class="release-sheet" data-release-card data-state="static">
+      <div class="release-state-line">
+        <span>Стабильная версия</span>
+        <span>Сборка 243</span>
+      </div>
+      <h3>Jerkgram 2.0.0</h3>
+      <div class="release-line" data-release-telegram-base>iOS 15.0+  ·  Telegram 13.5</div>
+      <div class="release-actions">
+        <p id="install-note" class="install-note">Перед установкой подпишите IPA. В Jerkgram нет push-уведомлений. Для них можно оставить официальный Telegram на том же устройстве.</p>
+        <a class="release-primary-action" data-release-download data-label="Скачать IPA" href="https://github.com/jerkgram/Jerkgram-iOS/releases/tag/v2.0.0" aria-describedby="install-note">
+          <span class="release-action-name">IPA на GitHub</span>
+          <span class="release-action-state">108,8 МБ</span>
+          <span class="release-action-arrow" aria-hidden="true">↗</span>
+        </a>
+        <p class="release-feedback" data-release-error role="status" hidden>Не удалось проверить данные загрузки. IPA и контрольная сумма доступны на странице релиза в GitHub.</p>
+        <div class="release-install-actions" data-stores hidden>
+          <details class="store-help">
+            <summary class="release-install-action" data-release-altstore>
+              <span class="release-action-name">Источник AltStore</span>
+              <span aria-hidden="true">＋</span>
+            </summary>
+            <div class="store-detail">
+              <p>Добавьте этот источник в AltStore Classic или SideStore. Для обоих приложений используется одна ссылка.</p>
+              <a class="store-url" href="https://jerkgram.app/altstore-source.json" data-altstore-source-url>https://jerkgram.app/altstore-source.json</a>
+              <button type="button" class="release-copy" data-copy="feed">Скопировать ссылку</button>
+            </div>
+          </details>
+          <a class="release-install-action" data-release-sidestore>
+            <span class="release-action-name">Открыть в SideStore</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+      <details class="release-details" data-release-details>
+        <summary><span>О выпуске</span><span class="release-details-verify">Проверить</span></summary>
+        <div class="release-details-body">
+          <div class="release-detail-row">
+<span>Версия</span><strong>2.0.0</strong>
+</div>
+          <div class="release-detail-row">
+<span>Сборка</span><strong>243</strong>
+</div>
+          <div class="release-detail-row">
+<span>Дата выпуска</span><time datetime="2026-12-30T12:05:26Z">30.12.2026</time>
+</div>
+          <div class="release-detail-row">
+<span>База Telegram для iOS</span><strong>13.5</strong>
+</div>
+          <div class="release-detail-row">
+<span>Минимальная iOS</span><strong>15.0</strong>
+</div>
+          <div class="release-detail-row">
+<span>Имя файла IPA</span><code>Jerkgram-2.0.0.ipa</code>
+</div>
+          <div class="release-detail-row">
+<span>Размер IPA</span><strong>108,8 МБ</strong>
+</div>
+          <div class="release-verify-block">
+            <span class="release-verify-label">SHA-256</span>
+            <code class="release-sha-full" data-release-detail-sha>02a5d27b2121d04226eb917a587f895a1f1f73facf3bc56686f659bd4b6017bf</code>
+            <button type="button" class="release-copy" hidden data-copy="sha">Скопировать SHA-256</button>
+          </div>
+          <div class="release-detail-row release-detail-link-row">
+            <span>Тег исходников</span><code>v2.0.0</code><a href="https://github.com/jerkgram/Jerkgram-iOS/tree/v2.0.0">Исходники ↗</a>
+          </div>
+        </div>
+      </details>
+      <div class="release-text-links">
+        <a href="https://github.com/jerkgram/Jerkgram-iOS/releases/tag/v2.0.0">Релиз на GitHub ↗</a>
+        <a href="https://github.com/jerkgram/Jerkgram-iOS/blob/v2.0.0/CHANGELOG_RU.md">Все изменения ↗</a>
+        <a href="https://github.com/jerkgram/Jerkgram-iOS/tree/v2.0.0">Исходный код ↗</a>
+        <a href="https://t.me/JerkgramiOS">Канал iOS ↗</a>
+        <a href="https://t.me/JerkgramCommunity">Сообщество ↗</a>
+      </div>
+      <span data-copy-result role="status" class="release-feedback" data-success="Скопировано" data-failed="Выделите текст для копирования"></span>
+    </div>
+  </div>
+</section>
+<section class="preinstall-brief" id="before-install">
+  <div class="shell">
+    <div class="preinstall-head visible" data-reveal data-motion="up">
+      <div>
+<p class="eyebrow">Перед установкой</p>
+<h2>Что важно знать</h2>
+</div>
+      <p>Нужна iOS 15 или новее. Если важны уведомления, оставьте на устройстве официальный Telegram.</p>
+    </div>
+    <div class="preinstall-list">
+      <article class="preinstall-item visible" data-reveal data-motion="up"><span class="preinstall-index">01 / Уведомления</span><h3>Push-уведомлений нет</h3>
+<p>Эта сборка Jerkgram не получает push-уведомления. На том же аккаунте их может получать официальный Telegram.</p></article>
+      <article class="preinstall-item visible" data-reveal data-motion="up"><span class="preinstall-index">02 / Два приложения</span><h3>Можно установить оба клиента</h3>
+<p>У Jerkgram свой идентификатор приложения. Его можно установить на одном устройстве с официальным Telegram.</p></article>
+      <article class="preinstall-item visible" data-reveal data-motion="up"><span class="preinstall-index">03 / Подпись</span><h3>Подпишите IPA</h3>
+<p>Файл распространяется без подписи. Используйте AltStore Classic, SideStore или привычный способ подписи и установки.</p></article>
+    </div>
+    
+  </div>
+</section>
+<section class="install" id="install"><div class="shell install-grid">
+<div>
+<p class="eyebrow">Установка</p>
+<h2>От файла до запуска</h2>
+</div>
+<div class="steps">
+<div class="step"><div>
+<h3>Скачайте IPA с GitHub</h3>
+<p>Сверьте версию и SHA-256 в сведениях о выпуске. Анонсы для iOS выходят в <a href="https://t.me/JerkgramiOS">@JerkgramiOS</a>.</p>
+</div></div>
+<div class="step"><div>
+<h3>Подпишите и установите</h3>
+<p>Воспользуйтесь своим инструментом подписи или добавьте источник Jerkgram в AltStore Classic или SideStore.</p>
+</div></div>
+<div class="step"><div>
+<h3>Нужна помощь?</h3>
+<p>Вопросы об установке и бета-тестировании можно задать в <a href="https://t.me/JerkgramCommunity">@JerkgramCommunity</a>.</p>
+</div></div>
+</div>
+</div></section>
+<section class="project-support-note" id="project-support">
+  <div class="shell"><div class="support-editorial visible" data-reveal data-motion="up"><div class="support-editorial-grid">
+<p class="eyebrow">Поддержка</p>
+<div>
+<h3>Поддержать Jerkgram</h3>
+<p>Помогите проекту с оборудованием для разработки и тестирования.</p>
+<a href="/ru/support/"><span>Подробнее</span> →</a>
+</div>
+</div></div></div>
+</section>
+<section class="faq" id="faq"><div class="shell faq-grid">
+<div>
+<p class="eyebrow">FAQ</p>
+<h2>Частые вопросы</h2>
+</div>
+<div>
+<details open><summary>Это официальный Telegram?</summary><p>Jerkgram — независимый клиент на базе Telegram для iOS. Проект развивается отдельно от Telegram.</p></details><details><summary>Где искать обновления?</summary><p>IPA и исходники доступны на GitHub. Релизы iOS выходят в <a href="https://t.me/JerkgramiOS">@JerkgramiOS</a>, Android — в <a href="https://t.me/JerkgramAndroid">@JerkgramAndroid</a>, а общие новости проекта — в <a href="https://t.me/JerkgramApp">@JerkgramApp</a>.</p></details><details><summary>Будут ли приходить push-уведомления?</summary><p>В этой сборке Jerkgram нет push-уведомлений. Чтобы получать их, оставьте официальный Telegram с активным аккаунтом.</p></details><details><summary>Можно оставить официальный Telegram?</summary><p>Да. У Jerkgram и Telegram разные идентификаторы приложений. Оба клиента можно установить на одно устройство.</p></details><details><summary>Нужно ли подписывать IPA?</summary><p>Да. Подпишите файл перед установкой или доверьте это AltStore Classic или SideStore.</p></details><details><summary>Как попасть в бета-тест?</summary><p>Присоединяйтесь к <a href="https://t.me/JerkgramCommunity">@JerkgramCommunity</a> для бета-тестирования, обсуждения и помощи.</p></details><details><summary>Какие данные сохраняет сайт?</summary><p>Сайт запоминает язык в браузере, если доступно локальное хранилище. Для сводной статистики посещений и производительности используется Cloudflare Web Analytics.</p></details>
+</div>
+</div></section>
+</main>
+<footer class="footer"><div class="shell footer-grid">
+<div class="footer-copy">
+<p>Jerkgram — независимый проект. Права на товарный знак Telegram принадлежат его владельцу.</p>
+<p class="footer-analytics">Статистика сайта через Cloudflare Web Analytics.</p>
+</div>
+<div class="footer-links">
+<a href="#download">Скачать</a><a href="https://github.com/jerkgram/Jerkgram-iOS/tree/v2.0.0">Исходники ↗</a><a href="https://t.me/JerkgramApp">Telegram</a><a href="https://t.me/JerkgramiOS">iOS</a><a href="https://t.me/JerkgramAndroid">Android</a><a href="https://t.me/JerkgramCommunity">Сообщество</a><a href="/ru/support/">Поддержать</a><a href="#top">Наверх ↑</a>
+</div>
+</div></footer>
+<!-- Cloudflare Web Analytics --><!-- End Cloudflare Web Analytics -->
+<script type="application/json" id="release-record">{"schemaVersion": 2, "status": "stable", "githubRepo": "jerkgram/Jerkgram-iOS", "version": "2.0.0", "build": "243", "telegramBaseVersion": "13.5", "minimumIOS": "15.0", "githubReleaseUrl": "https://github.com/jerkgram/Jerkgram-iOS/releases/tag/v2.0.0", "fileName": "Jerkgram-2.0.0.ipa", "downloadUrl": "https://github.com/jerkgram/Jerkgram-iOS/releases/download/v2.0.0/Jerkgram-2.0.0.ipa", "size": 108805257, "sha256": "02a5d27b2121d04226eb917a587f895a1f1f73facf3bc56686f659bd4b6017bf", "publicSourceTag": "v2.0.0", "sourceUrl": "https://github.com/jerkgram/Jerkgram-iOS/tree/v2.0.0", "releaseDate": "2026-12-30T12:05:26Z", "telegramChannelUrl": "https://t.me/JerkgramiOS", "telegramReleaseUrl": null, "communityUrl": "https://t.me/JerkgramCommunity", "altStoreSourceUrl": "https://jerkgram.app/altstore-source.json", "sideStoreSourceUrl": "https://jerkgram.app/altstore-source.json", "projectChannelUrl": "https://t.me/JerkgramApp", "iosChannelUrl": "https://t.me/JerkgramiOS", "androidChannelUrl": "https://t.me/JerkgramAndroid"}</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;256cb34cd79d4f419bc2612d9a0568b3&quot;}"></script>
+</body>
+</html>

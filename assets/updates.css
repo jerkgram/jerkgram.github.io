@@ -1,0 +1,144 @@
+/* Keep the existing type, spacing, palette and story layouts. */
+[hidden] { display: none !important }
+html { scroll-behavior: auto }
+.nav-links a, .release-text-links a, .community-action, .release-details-verify { color: #b6bdcc }
+.hero-copy>p:last-of-type { color: #b6bdc9 }
+.hero-copy .hero-tag { margin-top: 40px }
+.community-row p { color: #b4bdcb }
+.community-row .community-number { color: #99a2b3 }
+.community-row .community-action { color: #d3dae7 }
+.release-primary-action .release-action-state, .release-primary-action .release-action-arrow { grid-area: auto }
+html[lang=ru] :is(.features-intro, .bot-heading, .gift-heading, .once-heading, .community-heading) h2 {
+  line-height: .96; letter-spacing: -.055em; max-width: none; font-size: clamp(44px, 6.6vw, 102px)
+}
+html[lang=ru] .features-intro h2 { max-width: 13ch }
+@media (max-width: 899px) {
+  .hero-copy .hero-tag { margin-top: 30px }
+  html[lang=ru] :is(.features-intro, .bot-heading, .gift-heading, .once-heading, .community-heading) h2 {
+    font-size: clamp(37px, 12.2vw, 72px); max-width: 100%
+  }
+}
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px }
+.lang a { display: grid; place-items: center; min-height: 36px; min-width: 28px; color: #acaeb3; font-size: 12px; font-weight: 720; letter-spacing: .04em }
+.lang a.active { color: #fff }
+.lang span { color: #888b91 }
+html:not(.has-menu) .nav-menu-toggle { display: none }
+.nav-fallback { display: none }
+@media (max-width: 899px) {
+  html:not(.has-menu) .nav-fallback { display: inline-flex; color: #f2efe8; font-size: 13px }
+  .nav-tools { gap: 12px }
+}
+[data-reveal].visible { opacity: 1; transform: none }
+@keyframes enter-section {
+  from { opacity: .8; transform: var(--enter, translateY(16px)) }
+  to { opacity: 1; transform: none }
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-reveal].entered { animation: enter-section .65s cubic-bezier(.16,.8,.24,1) }
+  [data-motion="scale"], [data-motion="phone"] { --enter: translateY(18px) scale(.985) }
+}
+@media (min-width: 900px) {
+  [data-motion="left"] { --enter: translate(-18px,12px) }
+  [data-motion="right"] { --enter: translate(18px,12px) }
+}
+.install-note { max-width: 55ch; margin: 0; color: #ccd0db; font-size: 15px; line-height: 1.55; letter-spacing: -.01em }
+.hero-copy .install-note { max-width: 50ch; margin-top: 20px; font-size: 14px; color: #b6bdc9 }
+.hero-copy .hero-tag { max-width: 16ch }
+.hero-device { margin: 0 }
+.hero-device figcaption { margin: 24px auto 0; max-width: 38ch; font-size: 13px; line-height: 1.45; color: #b6bdc9; text-align: center }
+.support-hero h1 { margin-top: 20px; font-size: clamp(44px,14vw,86px); line-height: .96; letter-spacing: -.055em; max-width: 10ch }
+.support-hero-copy .sub, .support-hero-copy .quiet { color: #b6bdc9 }
+@media (min-width: 900px) {
+  .support-hero-grid { grid-template-columns: minmax(0,.95fr) minmax(0,1.05fr) }
+  .support-hero h1 { font-size: clamp(54px,6.1vw,90px) }
+}
+.eyebrow.muted { color: #abb0bc }
+.release-editorial-grid { position: relative }
+.release-actions .install-note { max-width: none; padding: 18px 0; border-bottom: 1px solid rgba(236,241,249,.22) }
+.release-detail-row>span:first-child, .release-verify-label, .release-intro .eyebrow { color: #a7b3c5 }
+.release-detail-row strong, .release-detail-row code, .release-sha-full { color: #e2e7ee }
+.release-detail-row, .release-detail-row code, .release-verify-label, .release-sha-full { font-size: 13px }
+.release-details .release-verify-block button { color: #cad5e4; font-size: 13px }
+.release-details .release-detail-link-row a { color: #c1ccdc }
+.release-details { scroll-margin-top: calc(var(--nav-h) + 10px) }
+.gift-heading .gift-qualifier, .bot-heading .bot-qualifier { color: #c1bbc1; line-height: 1.6; font-size: 13px }
+.release-line { margin-top: 18px; font-size: 18px; letter-spacing: -.02em; color: #c1c6d1 }
+.release-actions { margin-top: 24px }
+.release-sheet h3 { font-size: clamp(36px, 5vw, 68px); line-height: 1.02; letter-spacing: -.055em }
+.release-state-line { padding-bottom: 28px; color: #b5bdcc }
+.release-intro h2 { max-width: none; font-size: clamp(50px, 6.1vw, 88px); line-height: .96 }
+.release-intro>p:last-child { color: #b1b8c5 }
+.release-detail-row time { text-align: right }
+.release-primary-action .release-action-state { color: #bcc4d3; letter-spacing: 0; white-space: nowrap }
+.release-primary-action { gap: 12px }
+.release-install-actions { align-items: start; gap: 22px }
+.store-help { min-width: 0; border: 0; padding: 0; margin: 0 }
+.store-help summary { list-style: none }
+.store-help summary::-webkit-details-marker { display: none }
+.store-help[open] summary span:last-child { transform: rotate(45deg) }
+.store-help .store-detail { margin-top: 8px; padding: 0 0 12px; font-size: 14px; line-height: 1.55; color: #bec4d0 }
+.store-url { display: block; color: #e6ecf7; overflow-wrap: anywhere; user-select: all; -webkit-user-select: all }
+.release-copy { display: inline-block; margin: 10px 0 0; border: 1px solid #525866; border-radius: 22px; background: transparent; padding: 9px 13px; font-size: 13px; cursor: pointer; color: #ecf1f9 }
+.release-feedback { font-size: 14px; line-height: 1.45; color: #d3dbed }
+[data-copy-result] { position: absolute; overflow: hidden; width: 1px; height: 1px; clip-path: inset(50%) }
+.release-sha-full { user-select: all; -webkit-user-select: all }
+.community-row { min-width: 0 }
+.community-row .community-action { text-transform: none; letter-spacing: 0; font-size: 14px }
+.community-row h3 { overflow-wrap: anywhere }
+.install a,.faq a,.store-url { text-decoration: underline; text-underline-offset: .17em }
+.footer-links { flex-wrap: wrap }
+.footer p, .footer .footer-analytics { color: #a4acb5 }
+.step p, .step::before, .faq details p, .support-editorial p, .support-editorial .eyebrow,
+.preinstall-head p:last-child, .preinstall-index, .preinstall-item p, .preinstall-independence,
+.section-head p, .use-item p, .promise-line { color: #585f67 }
+.story-controls { grid-template-columns: 36px minmax(78px,220px) 36px 36px; gap: 10px }
+.story-arrow[data-pause] { font-size: 13px; line-height: 1 }
+[data-story-device] { touch-action: pan-y pinch-zoom }
+[data-story-carousel].is-manual-paused .story-segment.active::after { animation-play-state: paused }
+@media (max-width: 899px) {
+  .hero-device { margin-top: 6px }
+  .hero-copy .install-note { max-width: 44ch; margin-top: 16px }
+  .download.download-editorial { padding-top: 40px }
+  .release-intro .eyebrow { display: none }
+  .release-intro h2 { margin: 0 0 14px; max-width: none; font-size: clamp(34px, 8.7vw, 62px); line-height: 1.02 }
+  .release-detail-row time { text-align: left }
+  .release-detail-row { gap: 5px }
+  .release-sha-full { line-height: 1.6 }
+  .release-intro>p:last-child { font-size: 15px; line-height: 1.4 }
+  .release-editorial-grid { gap: 24px }
+  .release-sheet { padding-top: 14px }
+  .release-state-line { padding-bottom: 14px; gap: 12px }
+  .release-sheet h3 { font-size: clamp(30px, 8.8vw, 48px) }
+  .release-line { margin-top: 10px; font-size: 16px }
+  .release-actions { margin-top: 18px }
+  .release-actions .install-note { padding: 13px 0; font-size: 14px; line-height: 1.45 }
+  .release-primary-action { padding: 17px 0; grid-template-columns: minmax(0,1fr) auto auto }
+  .release-primary-action .release-action-name { font-size: 16px }
+  .release-primary-action .release-action-state { font-size: 12px }
+  .release-install-actions { gap: 14px }
+  .release-install-action { gap: 5px }
+  .story-controls { grid-template-columns: 32px minmax(72px,210px) 32px 32px; gap: 8px }
+}
+@media (max-width: 430px) {
+  html[lang=ru] .hero-actions { gap: 10px }
+  html[lang=ru] .hero-actions .cta { padding-inline: 15px }
+  .release-install-actions { grid-template-columns: 1fr; gap: 0 }
+  .release-detail-row code { overflow-wrap: anywhere }
+  .release-state-line { letter-spacing: .07em }
+}
+@media (max-width: 355px) {
+  .download.download-editorial { padding-top: 24px }
+  .release-intro>p:last-child { font-size: 14px }
+  .release-actions .install-note { padding: 11px 0; font-size: 14px }
+  .release-intro h2 { font-size: 31px }
+  .release-editorial-grid { gap: 18px }
+  .release-state-line { font-size: 10px }
+  .lang { gap: 2px }
+  .nav-tools { gap: 6px }
+  .site-nav { gap: 8px }
+  .release-primary-action .release-action-state { display: none }
+  .release-primary-action { grid-template-columns: minmax(0,1fr) auto }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal],.hero-profile span { opacity: 1 !important; transform: none !important }
+}

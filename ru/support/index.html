@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070b12">
+<title>Поддержать проект Jerkgram</title>
+
+<meta name="description" content="Как помочь разработке и тестированию Jerkgram. Задачи проекта, оборудование и способы поддержки.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Поддержать проект Jerkgram">
+<meta name="twitter:description" content="Как помочь разработке и тестированию Jerkgram. Задачи проекта, оборудование и способы поддержки.">
+<meta name="twitter:image" content="https://jerkgram.app/assets/preview-ru.png">
+<meta name="twitter:image:alt" content="Jerkgram 2.0.0 для iOS. Сборка 243 на базе Telegram 13.5.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jerkgram">
+<meta property="og:title" content="Поддержать проект Jerkgram">
+<meta property="og:description" content="Как помочь разработке и тестированию Jerkgram. Задачи проекта, оборудование и способы поддержки.">
+<meta property="og:url" content="https://jerkgram.app/ru/support/">
+<meta property="og:image" content="https://jerkgram.app/assets/preview-ru.png">
+<meta property="og:image:alt" content="Jerkgram 2.0.0 для iOS. Сборка 243 на базе Telegram 13.5.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<link rel="canonical" href="https://jerkgram.app/ru/support/">
+<link rel="alternate" hreflang="en" href="https://jerkgram.app/support/">
+<link rel="alternate" hreflang="ru" href="https://jerkgram.app/ru/support/">
+<link rel="alternate" hreflang="x-default" href="https://jerkgram.app/support/">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="/icon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<script>// Runs before the page is painted. Each language also has its own complete HTML.
+(() => {
+    const page = document.documentElement.lang;
+    const url = new URL(location.href);
+    const requested = url.searchParams.get("lang");
+    const valid = value => value === "ru" || value === "en";
+    let saved;
+    try { saved = localStorage.getItem("jg_lang"); } catch {}
+    const preferred = valid(saved) ? saved : (/^ru(?:-|$)/i.test(navigator.language) ? "ru" : "en");
+    const lang = valid(requested) ? requested : (page === "ru" ? "ru" : preferred);
+    if (location.protocol !== "http:" && location.protocol !== "https:") return;
+    if (valid(requested)) {
+        try {
+            localStorage.setItem("jg_lang", lang);
+            url.searchParams.delete("lang");
+        } catch { /* Keep the explicit selection in the URL if storage is blocked. */ }
+    }
+    if (lang !== page) {
+        const path = location.pathname.endsWith("/support/") || location.pathname.endsWith("/support/index.html")
+            ? "/support/" : "/";
+        url.pathname = (lang === "ru" ? "/ru" : "") + path;
+        location.replace(url.href);
+    } else if (location.href !== url.href) {
+        history.replaceState(history.state, "", url.href);
+    }
+})();
+</script><link rel="stylesheet" href="/assets/support.css">
+<link rel="stylesheet" href="/assets/updates.css">
+<script src="/assets/navigation.js" defer></script>
+</head>
+<body data-support-event="support_page_open">
+<header class="nav-wrap">
+  <div class="shell site-nav">
+    <a class="brand" href="/ru/">Jerkgram</a>
+    <nav class="nav-links" aria-label="Основное меню">
+      <a href="/ru/#features">Функции</a>
+      <a href="/ru/#download">Скачать</a>
+      <a href="/ru/#community">Сообщество</a>
+      <a href="https://github.com/jerkgram/Jerkgram-iOS/tree/v2.0.0" target="_blank" rel="noopener"><span>Исходники</span> ↗</a>
+      <a href="#top" aria-current="page">Поддержать</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="lang" aria-label="Выбор языка">
+<a href="/ru/support/?lang=ru" data-lang="ru" hreflang="ru" lang="ru" aria-label="Русский" class="active" aria-current="page">RU</a><span>/</span><a href="/support/?lang=en" data-lang="en" hreflang="en" lang="en" aria-label="English">EN</a>
+</div>
+      <a href="/ru/#download" class="nav-fallback">Скачать</a><button class="nav-menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="support-mobile-menu" data-close="Закрыть"><span data-menu-label>Меню</span><i aria-hidden="true"></i></button>
+    </div>
+  </div>
+  <nav class="mobile-menu" id="support-mobile-menu" data-mobile-menu aria-label="Мобильное меню" hidden>
+    <div class="shell mobile-menu-inner">
+      <a href="/ru/#features">Функции</a>
+      <a href="/ru/#download">Скачать</a>
+      <a href="/ru/#community">Сообщество</a>
+      <a href="https://github.com/jerkgram/Jerkgram-iOS/tree/v2.0.0" target="_blank" rel="noopener"><span>Исходники</span> ↗</a>
+      <a href="#top" aria-current="page">Поддержать</a>
+    </div>
+  </nav>
+</header>
+<main id="top">
+<section class="support-hero">
+  <div class="shell support-hero-grid">
+    <div>
+<p class="eyebrow muted">Поддержка проекта</p>
+<h1>Поддержать Jerkgram</h1>
+</div>
+    <div class="support-hero-copy">
+      <p class="lead">Jerkgram — бесплатный клиент с открытым кодом. Если он вам полезен, вы можете поддержать разработку.</p>
+      <p class="sub">Поддержка помогает оплачивать разработку, серверную и macOS-инфраструктуру, расходы, связанные с Apple, и другие технические нужды проекта.</p>
+      <p class="quiet">Добровольно · без платного уровня функций</p>
+    </div>
+  </div>
+</section>
+<section class="uses" id="uses">
+  <div class="shell">
+    <div class="section-head">
+      <p class="eyebrow">Инфраструктура</p>
+      <div>
+<h2>На что идёт поддержка</h2>
+<p>Эти инструменты и сервисы нужны для сборки, тестирования и выпуска новых версий Jerkgram.</p>
+</div>
+    </div>
+    <div class="use-grid">
+      <article class="use-item"><h3>Серверная инфраструктура</h3>
+<p>Зарубежные серверы для сервисов Jerkgram, API, инфраструктуры обновлений, тестовых backend-компонентов и других функций проекта, которым требуется постоянное сетевое окружение.</p></article>
+      <article class="use-item"><h3>macOS-разработка</h3>
+<p>Для полноценной разработки iOS-клиента необходима macOS-среда с Xcode. Постоянный Apple Silicon Mac позволит быстрее собирать, тестировать и отлаживать Jerkgram.</p></article>
+      <article class="use-item"><h3>Разработка и распространение через Apple</h3>
+<p>Apple Developer Program, сертификаты и другие расходы, связанные со сборкой, тестированием и распространением iOS-приложения.</p></article>
+      <article class="use-item"><h3>Инфраструктура проекта</h3>
+<p>Домены, мониторинг, сервисы разработки, хранение технических данных и другие расходы, необходимые для поддержки проекта.</p></article>
+    </div>
+  </div>
+</section>
+<section class="priorities" id="priorities">
+  <div class="shell priorities-grid">
+    <div>
+<p class="eyebrow muted">Сейчас</p>
+<h2>Текущие приоритеты</h2>
+<p class="priorities-intro">Оборудование и сервисы, которые сейчас особенно нужны проекту.</p>
+</div>
+    <div class="priority-list" aria-label="Текущие приоритеты">
+      <div class="priority-row" data-priority-id="apple-silicon" data-sponsor-name="" data-sponsor-url="">
+<span class="priority-name">Mac с Apple Silicon для разработки</span><span class="priority-status">Ищем спонсора</span>
+</div>
+      <div class="priority-row" data-priority-id="foreign-vps" data-sponsor-name="" data-sponsor-url="">
+<span class="priority-name">Аренда зарубежных серверов</span><span class="priority-status">Ищем спонсора</span>
+</div>
+      <div class="priority-row" data-priority-id="apple-developer" data-sponsor-name="" data-sponsor-url="">
+<span class="priority-name">Apple Developer Program</span><span class="priority-status">Необходимо</span>
+</div>
+    </div>
+  </div>
+</section>
+<section class="promise" id="free">
+  <div class="shell promise-grid">
+    <p class="eyebrow">Бесплатность проекта</p>
+    <div class="promise-copy">
+<h2>Поддержка не открывает функции.</h2>
+<p>Основные возможности Jerkgram остаются бесплатными независимо от того, поддерживает пользователь проект финансово или нет.</p>
+<p><strong>Jerkgram останется бесплатным клиентом с открытым кодом.</strong></p>
+<div class="promise-line">Поддержка добровольная. Без подписки и платного уровня функций.</div>
+</div>
+  </div>
+</section>
+<section class="methods" id="ways">
+  <div class="shell">
+    <div class="methods-head">
+<p class="eyebrow muted">Поддержка</p>
+<div>
+<h2>Поддержать проект</h2>
+<p>Выберите способ только если сами хотите помочь. Jerkgram не получает платёжные данные с этой страницы.</p>
+</div>
+</div>
+    <div class="method-grid">
+      <article class="method-card">
+        <p class="method-kicker">RUB · Российские карты</p>
+        <h3>ЮMoney</h3>
+        <p>Простой способ добровольно поддержать проект в рублях.</p>
+        <div class="method-actions"><a class="method-action primary" href="https://yoomoney.ru/fundraise/1K6304PANCM.260909" target="_blank" rel="noopener" data-support-event="support_yoomoney_click">Поддержать в рублях</a></div>
+      </article>
+      <article class="method-card">
+        <div class="crypto-head">
+          <p class="method-kicker">Криптовалюта</p>
+          <div class="crypto-tabs" role="tablist" aria-label="Сеть криптовалюты" hidden="">
+            <button class="crypto-tab" type="button" role="tab" id="crypto-tab-ton" aria-controls="crypto-panel-ton" aria-selected="true" tabindex="0" data-crypto-tab="ton">TON</button>
+            <button class="crypto-tab" type="button" role="tab" id="crypto-tab-trc20" aria-controls="crypto-panel-trc20" aria-selected="false" tabindex="-1" data-crypto-tab="trc20">USDT TRC20</button>
+          </div>
+        </div>
+
+        <div class="crypto-panel" id="crypto-panel-ton" role="tabpanel" aria-labelledby="crypto-tab-ton" data-crypto-panel="ton">
+          <div class="crypto-layout">
+            <div>
+              <h3>TON</h3>
+              <p>Поддержка в сети TON. Используйте этот адрес только для TON / Toncoin и совместимых активов сети TON.</p>
+              <code class="crypto-address" aria-label="Адрес TON">UQArdz...2zVo</code>
+              <div class="method-actions">
+                <a class="method-action primary" href="ton://transfer/UQArdzNSTkjUDwvAVR9xBqRRZeFL_jsWH866XDBSFCgU2zVo" data-support-event="support_ton_wallet_open">Открыть в кошельке</a>
+                <button class="method-action" type="button" data-crypto-copy data-copy-value="UQArdzNSTkjUDwvAVR9xBqRRZeFL_jsWH866XDBSFCgU2zVo" data-copy-label-key="tonCopy" data-support-event="support_ton_copy" hidden="">Скопировать адрес</button>
+              </div>
+              <div class="copy-feedback" data-copy-feedback="ton" aria-live="polite"></div>
+            </div>
+            <div class="qr-card"><img src="/support/ton-wallet-qr.png" width="184" height="218" alt="QR-код TON для получения перевода"></div>
+          </div>
+          <div class="privacy-note">QR-код получен из кошелька для публичного TON-адреса Jerkgram. Эта страница не отправляет платёжные данные.</div>
+        </div>
+
+        <div class="crypto-panel" id="crypto-panel-trc20" role="tabpanel" aria-labelledby="crypto-tab-trc20" data-crypto-panel="trc20">
+          <div class="crypto-layout">
+            <div>
+              <h3>USDT TRC20</h3>
+              <p>Поддержка через USDT в сети TRON (TRC20). Отправляйте на этот адрес только USDT TRC20.</p>
+              <code class="crypto-address" aria-label="Адрес USDT TRC20">TFX4rh...96LwD</code>
+              <div class="method-actions">
+                <button class="method-action primary" type="button" data-crypto-copy data-copy-value="TFX4rhQnMgNMa8Qr1XzJDdYY7wSQZ96LwD" data-copy-label-key="trcCopy" data-support-event="support_trc20_copy" hidden="">Скопировать адрес</button>
+              </div>
+              <div class="copy-feedback" data-copy-feedback="trc20" aria-live="polite"></div>
+            </div>
+            <div class="qr-card"><img src="/support/usdt-trc20-wallet-qr.png" width="184" height="219" alt="QR-код USDT TRC20 для получения перевода"></div>
+          </div>
+          <div class="privacy-note">QR-код получен из кошелька для публичного USDT TRC20-адреса Jerkgram. Эта страница не отправляет платёжные данные.</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="shell footer-grid">
+    <div class="footer-copy">
+<p>Jerkgram — независимый проект. Права на товарный знак Telegram принадлежат его владельцу.</p>
+<p class="footer-analytics">Статистика сайта через Cloudflare Web Analytics.</p>
+</div>
+    <div class="footer-links">
+<a href="/ru/#download">Скачать</a><a href="https://github.com/jerkgram/Jerkgram-iOS/tree/v2.0.0">Исходники ↗</a><a href="https://t.me/JerkgramApp">Telegram</a><a href="https://t.me/JerkgramiOS">iOS</a><a href="https://t.me/JerkgramAndroid">Android</a><a href="https://t.me/JerkgramCommunity">Сообщество</a><a href="/ru/support/">Поддержать</a><a href="#top">Наверх ↑</a>
+</div>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><!-- End Cloudflare Web Analytics -->
+<script>(() => {
+const I18N={"ru": {"tonCopy": "Скопировать адрес", "copied": "Скопировано", "copyUnavailable": "При необходимости скопируйте адрес вручную в кошельке.", "trcCopy": "Скопировать адрес"}};
+function setCryptoTab(name,focus=false){
+  const tabs=[...document.querySelectorAll('[data-crypto-tab]')];
+  const panels=[...document.querySelectorAll('[data-crypto-panel]')];
+  if(!tabs.some(tab=>tab.dataset.cryptoTab===name))return;
+  tabs.forEach(tab=>{
+    const active=tab.dataset.cryptoTab===name;
+    tab.setAttribute('aria-selected',String(active));
+    tab.tabIndex=active?0:-1;
+    if(active&&focus)tab.focus();
+  });
+  panels.forEach(panel=>{panel.hidden=panel.dataset.cryptoPanel!==name;});
+}
+document.querySelectorAll('[data-crypto-tab]').forEach(tab=>{
+  tab.addEventListener('click',()=>setCryptoTab(tab.dataset.cryptoTab));
+  tab.addEventListener('keydown',event=>{
+    if(!['ArrowLeft','ArrowRight'].includes(event.key))return;
+    event.preventDefault();
+    const tabs=[...document.querySelectorAll('[data-crypto-tab]')];
+    const index=tabs.indexOf(tab);
+    const delta=event.key==='ArrowRight'?1:-1;
+    const next=tabs[(index+delta+tabs.length)%tabs.length];
+    setCryptoTab(next.dataset.cryptoTab,true);
+  });
+});
+async function copyCryptoAddress(button){
+  const value=button?.dataset.copyValue||'';
+  const labelKey=button?.dataset.copyLabelKey||'tonCopy';
+  const panel=button?.closest('[data-crypto-panel]');
+  const feedback=panel?.querySelector('[data-copy-feedback]');
+  if(!button||!value)return;
+  let copied=false;
+  if(navigator.clipboard?.writeText){try{await navigator.clipboard.writeText(value);copied=true;}catch{}}
+  if(!copied){
+    const textarea=document.createElement('textarea');textarea.value=value;textarea.setAttribute('readonly','');textarea.style.position='fixed';textarea.style.opacity='0';textarea.style.pointerEvents='none';document.body.appendChild(textarea);textarea.select();
+    try{copied=document.execCommand('copy');}catch{}
+    textarea.remove();
+  }
+  const lang=document.documentElement.lang==='ru'?'ru':'en';
+  const original=I18N[lang][labelKey]||I18N[lang].tonCopy;
+  if(copied){
+    button.textContent=I18N[lang].copied;
+    if(feedback)feedback.textContent=I18N[lang].copied;
+    setTimeout(()=>{
+      const liveLang=document.documentElement.lang==='ru'?'ru':'en';
+      button.textContent=I18N[liveLang][labelKey]||I18N[liveLang].tonCopy;
+      if(feedback)feedback.textContent='';
+    },1200);
+  }else{
+    if(feedback)feedback.textContent=I18N[lang].copyUnavailable;
+    button.textContent=original;
+  }
+}
+document.querySelectorAll('[data-crypto-copy]').forEach(button=>button.addEventListener('click',()=>copyCryptoAddress(button)));
+
+setCryptoTab('ton');
+document.querySelectorAll('[data-crypto-copy], [role="tablist"]').forEach(el => el.hidden = false);
+})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;256cb34cd79d4f419bc2612d9a0568b3&quot;}"></script>
+</body>
+</html>
