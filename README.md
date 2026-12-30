@@ -2,9 +2,9 @@
 
 **[English](https://jerkgram.app/) · [Русский](https://jerkgram.app/ru/)**
 
-This repository serves the Jerkgram website via GitHub Pages. The iOS app and its source are in [Jerkgram-iOS](https://github.com/jerkgram/Jerkgram-iOS).
+This repository serves the Jerkgram website via GitHub Pages. The site hosts the iOS installation guide and links to the official Android channel.
 
-Главная страница и страница поддержки доступны на двух языках. Для просмотра этих страниц не нужен JavaScript. Исходники клиента и IPA публикуются в [репозитории iOS](https://github.com/jerkgram/Jerkgram-iOS/releases).
+На сайте есть инструкция по установке клиента для iOS и ссылка на официальный канал Android. Главная страница и страница поддержки доступны на двух языках и работают без JavaScript.
 
 | Page | English | Русский |
 |---|---|---|
@@ -12,6 +12,9 @@ This repository serves the Jerkgram website via GitHub Pages. The iOS app and it
 | Project | [Support](https://jerkgram.app/support/) | [Поддержать](https://jerkgram.app/ru/support/) |
 
 ## Releases · Релизы
+
+- **[iOS](https://github.com/jerkgram/Jerkgram-iOS)** · [2.0.0 · Build 243](https://github.com/jerkgram/Jerkgram-iOS/releases/tag/v2.0.0) · [IPA](https://jerkgram.app/#download)
+- **[Android](https://github.com/jerkgram/Jerkgram-Android)** · [1.1.0 · Build 4](https://github.com/jerkgram/Jerkgram-Android/blob/main/CHANGELOG.md) (source · исходники) · [APK](https://t.me/JerkgramAndroid)
 
 The [release pointer](latest.json), [mirror list](mirrors.json) and [shared source for AltStore Classic and SideStore](altstore-source.json) point to the same GitHub IPA. The first entry in the feed uses the app’s bundle version and build number. The Jerkgram version is in `marketingVersion`. The two localized pages link to the release on GitHub until the metadata matches.
 

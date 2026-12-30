@@ -8,7 +8,7 @@
       <stop offset="1" stop-color="#371f2b"/>
     </linearGradient>
   </defs>
-  <rect width="640" height="640" fill="url(#plum)"/>
+  <rect width="640" height="640" rx="144" fill="url(#plum)"/>
   <path id="plane" fill="#d8efff" d="
     M463 191
     C381 225 248 284 169 319
