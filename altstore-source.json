@@ -17,6 +17,17 @@
       "versions": [
         {
           "version": "13.5",
+          "buildVersion": "248",
+          "marketingVersion": "2.0.1",
+          "date": "2026-12-31T13:24:27Z",
+          "localizedDescription": "Jerkgram 2.0.1 · Build 248. Fixes for startup, video backgrounds in settings, forum selection and unread reactions.\n\nJerkgram 2.0.1 · Сборка 248. Исправления запуска, видеофона в настройках, выбора сообщений в темах и непрочитанных реакций.",
+          "downloadURL": "https://github.com/jerkgram/Jerkgram-iOS/releases/download/v2.0.1/Jerkgram-2.0.1.ipa",
+          "size": 104804278,
+          "sha256": "96a42d30b67e6b84cb4786277571f964d4336f56d41a5b74286350a761986757",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "13.5",
           "buildVersion": "243",
           "marketingVersion": "2.0.0",
           "date": "2026-12-30T12:05:26Z",

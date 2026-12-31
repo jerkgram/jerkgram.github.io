@@ -5,9 +5,9 @@
     "name": "GitHub Releases",
     "type": "canonical",
     "repository": "jerkgram/Jerkgram-iOS",
-    "releaseUrl": "https://github.com/jerkgram/Jerkgram-iOS/releases/tag/v2.0.0",
-    "downloadUrl": "https://github.com/jerkgram/Jerkgram-iOS/releases/download/v2.0.0/Jerkgram-2.0.0.ipa",
-    "sha256": "02a5d27b2121d04226eb917a587f895a1f1f73facf3bc56686f659bd4b6017bf"
+    "releaseUrl": "https://github.com/jerkgram/Jerkgram-iOS/releases/tag/v2.0.1",
+    "downloadUrl": "https://github.com/jerkgram/Jerkgram-iOS/releases/download/v2.0.1/Jerkgram-2.0.1.ipa",
+    "sha256": "96a42d30b67e6b84cb4786277571f964d4336f56d41a5b74286350a761986757"
   },
   "mirrors": []
 }

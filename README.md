@@ -13,7 +13,7 @@ This repository serves the Jerkgram website via GitHub Pages. The site hosts the
 
 ## Releases · Релизы
 
-- **[iOS](https://github.com/jerkgram/Jerkgram-iOS)** · [2.0.0 · Build 243](https://github.com/jerkgram/Jerkgram-iOS/releases/tag/v2.0.0) · [IPA](https://jerkgram.app/#download)
+- **[iOS](https://github.com/jerkgram/Jerkgram-iOS)** · [2.0.1 · Build 248](https://github.com/jerkgram/Jerkgram-iOS/releases/tag/v2.0.1) · [IPA](https://jerkgram.app/#download)
 - **[Android](https://github.com/jerkgram/Jerkgram-Android)** · [1.1.0 · Build 4](https://github.com/jerkgram/Jerkgram-Android/blob/main/CHANGELOG.md) (source · исходники) · [APK](https://t.me/JerkgramAndroid)
 
 The [release pointer](latest.json), [mirror list](mirrors.json) and [shared source for AltStore Classic and SideStore](altstore-source.json) point to the same GitHub IPA. The first entry in the feed uses the app’s bundle version and build number. The Jerkgram version is in `marketingVersion`. The two localized pages link to the release on GitHub until the metadata matches.
